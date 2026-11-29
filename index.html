@@ -70,6 +70,18 @@ body {
   margin-top:14px; padding:9px 24px; border:0; border-radius:20px;
   background:var(--brown); color:white; font-size:15px;
 }
+.pix {
+  margin:14px 0 0; padding:12px 10px 14px;
+  border:1.5px dashed var(--gold); border-radius:16px; background:var(--cream);
+}
+.dialog .pix p { margin:4px 0; }
+.dialog .pix-t { font-weight:600; }
+.dialog .pix-k { font:600 21px/1.2 Georgia,serif; letter-spacing:.5px; user-select:all; }
+.dialog .pix-n { font-size:15px; opacity:.9; }
+.copy {
+  margin-top:8px; padding:7px 18px; border:1.5px solid var(--brown); border-radius:20px;
+  background:transparent; color:var(--brown); font:600 14px Georgia,serif; cursor:pointer;
+}
 @media(max-width:380px) {
   .cards { gap:6px; }
   .card { min-height:78px; padding:9px 4px; }
@@ -101,8 +113,29 @@ body {
     <p>👕 Roupas — tamanho 2</p>
     <p>👟 Calçados — número 22</p>
     <p>🧸 Brinquedos</p>
+    <div class="pix">
+      <p class="pix-t">💸 Ou, se preferir, Pix</p>
+      <p class="pix-k" id="pixKey">15101833886</p>
+      <p class="pix-n">Emanuel Anastacio Souza</p>
+      <button class="copy" type="button" onclick="copyPix(this)">Copiar chave Pix</button>
+    </div>
     <button class="close" type="button" onclick="document.getElementById('gifts').classList.remove('show')">Fechar</button>
   </section>
 </div>
+<script>
+function copyPix(btn) {
+  var key = document.getElementById('pixKey').textContent.trim();
+  function done() { btn.textContent = 'Chave copiada ✓'; setTimeout(function(){ btn.textContent = 'Copiar chave Pix'; }, 2500); }
+  function fallback() {
+    var t = document.createElement('textarea');
+    t.value = key; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    try { document.execCommand('copy'); done(); } catch (e) { prompt('Copie a chave Pix:', key); }
+    document.body.removeChild(t);
+  }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(key).then(done, fallback);
+  else fallback();
+}
+</script>
 </body>
 </html>
