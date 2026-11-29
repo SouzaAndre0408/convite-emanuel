@@ -3,9 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Emanuel — 1 aninho | Convite</title>
 <meta name="description" content="Vai ter festa na arca! 02 de janeiro de 2027, às 12h • Chácara Branca de Neve, Jundiaí. Toque para ver o convite, o endereço e confirmar presença.">
-<meta name="theme-color" content="#e4f0fe">
+<meta name="theme-color" content="#eaf4ff">
 <link rel="icon" href="preview.jpg">
 <link rel="canonical" href="https://souzaandre0408.github.io/convite-emanuel/">
 <meta property="og:type" content="website">
@@ -24,23 +23,86 @@
 <meta name="twitter:title" content="Emanuel — 1 aninho 🎈">
 <meta name="twitter:description" content="Vai ter festa na arca! 02 de janeiro de 2027, às 12h • Chácara Branca de Neve, Jundiaí. Toque para ver o convite, o endereço e confirmar presença.">
 <meta name="twitter:image" content="https://souzaandre0408.github.io/convite-emanuel/preview.jpg?v=2">
+<title>Emanuel — 1 aninho | Convite interativo</title>
 <style>
-  html,body{margin:0;padding:0}
-  body{background:#e4f0fe;min-height:100vh}
-  .convite{position:relative;width:min(100vw,calc(100vh * 1175 / 2089),620px);margin:0 auto;aspect-ratio:1175/2089}
-  @media (max-width:700px){.convite{width:100vw}}
-  .convite img{display:block;width:100%;height:100%;user-select:none;-webkit-user-drag:none}
-  .hot{position:absolute;display:block;border-radius:5%/12%;-webkit-tap-highlight-color:rgba(138,79,34,.15)}
-  .hot:focus-visible{outline:3px solid #8a4f22;outline-offset:2px}
+:root {
+  --blue: #eaf4ff; --cream: #fff4df; --brown: #875126; --gold: #d7b17a;
+}
+* { box-sizing: border-box; }
+body {
+  margin:0; color:var(--brown);
+  background: linear-gradient(180deg,#eaf4ff 0%,#f4f8ff 100%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+.wrap { width:min(100%,760px); margin:0 auto; }
+.art { display:block; width:100%; height:auto; }
+.actions {
+  padding:18px 18px 28px;
+  background:linear-gradient(180deg, rgba(234,244,255,.97), rgba(239,247,255,.99));
+  text-align:center;
+}
+.caption { margin:0 0 14px; font-size:clamp(16px,3.8vw,21px); font-style:italic; }
+.cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.card {
+  min-height:86px; padding:12px 7px;
+  display:flex; flex-direction:column; justify-content:center; align-items:center; gap:6px;
+  text-decoration:none; color:var(--brown); cursor:pointer;
+  border:1.5px dashed var(--gold); border-radius:17px;
+  background:var(--cream); box-shadow:0 2px 7px rgba(115,78,39,.10);
+  font:600 clamp(12px,2.8vw,16px)/1.2 Georgia,serif;
+}
+.card .icon { font-size:clamp(22px,5vw,29px); line-height:1; }
+.card:active { transform:scale(.98); }
+.note { margin:13px 0 0; font-size:12px; opacity:.8; }
+.backdrop {
+  display:none; position:fixed; inset:0; z-index:5; padding:20px;
+  background:rgba(38,48,60,.45); align-items:center; justify-content:center;
+}
+.backdrop.show { display:flex; }
+.dialog {
+  width:min(100%,340px); padding:24px 22px 18px; text-align:center;
+  background:#fff9ed; border:1.5px solid var(--gold); border-radius:20px;
+  box-shadow:0 12px 38px rgba(0,0,0,.2); color:var(--brown);
+}
+.dialog h2 { margin:0 0 12px; font:italic 25px Georgia,serif; }
+.dialog p { margin:8px 0; font-size:18px; }
+.close {
+  margin-top:14px; padding:9px 24px; border:0; border-radius:20px;
+  background:var(--brown); color:white; font-size:15px;
+}
+@media(max-width:380px) {
+  .cards { gap:6px; }
+  .card { min-height:78px; padding:9px 4px; }
+}
 </style>
 </head>
 <body>
-  <main class="convite">
-    <img src="convite.jpg?v=2" width="1175" height="2089" alt="Convite do Emanuel de 1 aninho com tema Arca de Noé: 02 de janeiro às 12h, Chácara Branca de Neve, R. Emygdio Belenton, 171 - Rio Acima, Jundiaí. Confirmar presença até 15/12. Levar kit churras e roupa de banho. Sugestão de presente: roupas tamanho 2, calçados número 22 e brinquedos.">
-    <a class="hot" style="left:51.064%;top:47.391%;width:45.957%;height:6.702%" href="https://www.google.com/maps/search/?api=1&amp;query=Ch%C3%A1cara%20Branca%20de%20Neve%2C%20Rua%20Emygdio%20Belenton%2C%20171%2C%20Rio%20Acima%2C%20Jundia%C3%AD%2C%20SP" target="_blank" rel="noopener" aria-label="Abrir endereço no mapa"></a>
-    <a class="hot" style="left:6.809%;top:55.050%;width:43.404%;height:7.755%" href="https://wa.me/5511951512828?text=Ol%C3%A1!%20Confirmo%20minha%20presen%C3%A7a%20no%20anivers%C3%A1rio%20do%20Emanuel." target="_blank" rel="noopener" aria-label="Confirmar presença pelo WhatsApp"></a>
-    <a class="hot" style="left:6.809%;top:65.199%;width:43.404%;height:7.180%" href="https://www.google.com/maps/search/?api=1&amp;query=Ch%C3%A1cara%20Branca%20de%20Neve%2C%20Rua%20Emygdio%20Belenton%2C%20171%2C%20Rio%20Acima%2C%20Jundia%C3%AD%2C%20SP" target="_blank" rel="noopener" aria-label="Endereço"></a>
-    <a class="hot" style="left:50.723%;top:65.199%;width:43.404%;height:7.180%" href="https://wa.me/5511951512828?text=Ol%C3%A1!%20Confirmo%20minha%20presen%C3%A7a%20no%20anivers%C3%A1rio%20do%20Emanuel." target="_blank" rel="noopener" aria-label="Confirme sua presença"></a>
-  </main>
+<main class="wrap">
+  <img class="art" src="convite.jpg?v=3" width="1175" height="1536" alt="Convite do Emanuel de 1 aninho com tema Arca de Noé">
+  <section class="actions" aria-label="Ações do convite">
+    <p class="caption">Toque nas caixinhas para acessar as informações 💛</p>
+    <div class="cards">
+      <a class="card" href="https://www.google.com/maps/search/?api=1&query=Ch%C3%A1cara%20Branca%20de%20Neve%2C%20Rua%20Emygdio%20Belenton%2C%20171%2C%20Rio%20Acima%2C%20Jundia%C3%AD%2C%20SP" target="_blank" rel="noopener">
+        <span class="icon">📍</span><span>Endereço</span>
+      </a>
+      <a class="card" href="https://wa.me/5511951512828?text=Ol%C3%A1!%20Confirmo%20minha%20presen%C3%A7a%20no%20anivers%C3%A1rio%20do%20Emanuel." target="_blank" rel="noopener">
+        <span class="icon">💌</span><span>Confirmar presença</span>
+      </a>
+      <button class="card" type="button" onclick="document.getElementById('gifts').classList.add('show')">
+        <span class="icon">🎁</span><span>Sugestões de presentes</span>
+      </button>
+    </div>
+    <p class="note">Emanuel • 1 aninho • 02 de janeiro de 2027, às 12h</p>
+  </section>
+</main>
+<div class="backdrop" id="gifts" role="dialog" aria-modal="true" aria-labelledby="giftTitle" onclick="if(event.target===this)this.classList.remove('show')">
+  <section class="dialog">
+    <h2 id="giftTitle">Sugestões de presentes</h2>
+    <p>👕 Roupas — tamanho 2</p>
+    <p>👟 Calçados — número 22</p>
+    <p>🧸 Brinquedos</p>
+    <button class="close" type="button" onclick="document.getElementById('gifts').classList.remove('show')">Fechar</button>
+  </section>
+</div>
 </body>
 </html>
