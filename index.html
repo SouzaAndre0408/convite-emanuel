@@ -136,6 +136,7 @@ function copyPix(btn) {
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(key).then(done, fallback);
   else fallback();
 }
+if (location.hash === '#presentes') document.getElementById('gifts').classList.add('show');
 </script>
 </body>
 </html>
